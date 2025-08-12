@@ -113,14 +113,22 @@ export default function Window({
         
         <div className="flex space-x-2">
           <button
-            onClick={toggleScale}
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              toggleScale();
+            }}
             className="text-white hover:bg-white hover:bg-opacity-20 p-1 rounded"
             data-testid={`button-scale-${id}`}
           >
             <Maximize2 size={14} />
           </button>
           <button
-            onClick={onClose}
+            onClick={(e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              onClose();
+            }}
             className="text-white hover:bg-red-500 p-1 rounded"
             data-testid={`button-close-${id}`}
           >

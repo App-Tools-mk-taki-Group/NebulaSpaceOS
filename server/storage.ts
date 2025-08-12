@@ -105,8 +105,13 @@ export class MemStorage implements IStorage {
     } else {
       const id = randomUUID();
       const settings: UserSettings = {
-        ...insertSettings,
         id,
+        userId: insertSettings.userId || null,
+        desktopScale: insertSettings.desktopScale || null,
+        backgroundAnimation: insertSettings.backgroundAnimation || null,
+        systemVolume: insertSettings.systemVolume || null,
+        soundEffects: insertSettings.soundEffects || null,
+        settings: insertSettings.settings || null,
       };
       this.userSettings.set(id, settings);
       return settings;

@@ -119,7 +119,7 @@ export default function SnakeGame() {
   // Game loop
   useEffect(() => {
     if (gameState.gameRunning) {
-      gameLoopRef.current = setInterval(moveSnake, 150);
+      gameLoopRef.current = setInterval(moveSnake, 150) as any;
     } else {
       if (gameLoopRef.current) {
         clearInterval(gameLoopRef.current);

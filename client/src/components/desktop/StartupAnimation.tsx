@@ -19,7 +19,7 @@ export default function StartupAnimation() {
           />
         </div>
       </div>
-      <style jsx>{`
+      <style>{`
         @keyframes loading {
           from { width: 0%; }
           to { width: 100%; }
